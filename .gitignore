@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+
+# Datasets and uploaded files
+uploads/
+*.log
+
+# Environment variables
+.env
+
+# Model files
+*.pkl
+*.joblib
